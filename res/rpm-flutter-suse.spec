@@ -62,7 +62,6 @@ cp /usr/share/rustdesk/files/rustdesk-link.desktop /usr/share/applications/
 ln -sf /usr/share/rustdesk/rustdesk /usr/bin/rustdesk
 systemctl daemon-reload
 systemctl enable rustdesk
-systemctl start rustdesk
 update-desktop-database
 
 %preun
